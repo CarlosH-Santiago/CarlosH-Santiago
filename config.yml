@@ -64,15 +64,15 @@ galaxy_arms:
 #   arm: 0-2                  — Which galaxy arm to associate with (index)
 #   description: "..."        — Short description shown on the card
 projects:
-  - repo: "CarlosH-Santiago/GitHubSearch"
+  - repo: "CarlosH-Santiago/Ecoquintal"
     arm: 0
-    description: "Este é um aplicativo Android desenvolvido como parte de um desafio. Ele permite ao usuário pesquisar por um nome de usuário no GitHub e exibe uma lista de seus repositórios públicos."
-  - repo: "CarlosH-Santiago/CombustionCarApp_DIO_Cognizant"
+    description: "Sistema de baixo custo para reutilizar águas cinzentas. Tecnologia verde que reduz consumo e irriga de forma sustentável."
+  - repo: "CarlosH-Santiago/Landing-Page-Estetica-Dental"
     arm: 1
-    description: "Aplicativo Android para calcular a autonomia de carros a combustão, construído com Kotlin e componentes modernos do Android."
-  - repo: "CarlosH-Santiago/manga_rosa_memory_game--oat_1"
+    description: "Landing page institucional de alta conversão para consultório odontológico de alto padrão."
+  - repo: "CarlosH-Santiago/Vitalis-Saude-Digital"
     arm: 0
-    description: "Implementação de um Jogo da Memória via terminal, desenvolvido como parte da OAT 1 da diciplina de Estrutura de dados."
+    description: "Documentação técnica oficial de engenharia de software, arquitetura de dados e infraestrutura em nuvem da Vitalis Saúde Digital."
 
 # Theme color overrides (optional — defaults to deep space palette)
 # All values must be valid hex color codes (#RRGGBB)
